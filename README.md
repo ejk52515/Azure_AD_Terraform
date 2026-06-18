@@ -4,7 +4,7 @@ Deploys a **Windows Server 2022 Active Directory Domain Controller** to Azure us
 
 > This is a hands-on portfolio lab. The headline isn't "a DC got deployed" — it's the **production access and secrets patterns** around it, and an honest account of which corners were deliberately cut for a single-day lab and how they'd be uncut in production.
 
-📹 **[Video walkthrough](https://www.loom.com/share/05ba84f0751843c687da5a248a5b36ae)** — a guided tour of each file, the design decisions, and what would change in a real enterprise environment.
+📹 **[Video walkthrough](https://www.loom.com/share/7eaa256aae3e427e86986cd7cc5bb079)** — a guided tour of each file, the design decisions, and what would change in a real enterprise environment.
 
 ---
 
