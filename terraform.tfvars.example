@@ -1,0 +1,7 @@
+yourname       = "yourname"
+location       = "southafricanorth"
+admin_username = "your admin username"
+my_ip          = "your ip address"   # your public IP as /32 — get it with: curl.exe -s ifconfig.me
+kv_name        = "kv-adlab-unique-01" # must be globally unique, 3-24 chars
+domain_name    = "corp.example.com"
+domain_netbios = "CORP"
